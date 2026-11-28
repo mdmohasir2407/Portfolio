@@ -1,0 +1,101 @@
+<!-- ===== REMOVED ACHIEVEMENTS BACKUP ===== -->
+
+<!-- Achievement 1: International Client (UK) -->
+<div class="achievement-card aos-init aos-animate" data-aos="fade-up" data-aos-delay="100" style="opacity: 1; transform: none;">
+    <div class="ach-glow-ring ach-glow-green"></div>
+    <div class="ach-icon-wrapper">
+        <div class="ach-icon ach-icon-green"><i class="fas fa-handshake"></i></div>
+        <div class="ach-badge ach-badge-green">₹40K Project</div>
+    </div>
+    <div class="ach-body">
+        <div class="ach-tag-row">
+            <span class="ach-tag international">🇬🇧 UK Client</span>
+            <span class="ach-tag live"> Live</span>
+            <span class="ach-tag org">International</span>
+        </div>
+        <h3 class="ach-title">International Client Delivery — UK</h3>
+        <p class="ach-desc">Delivered a <strong>complete digital growth package</strong> for
+            <strong>PropCare NW</strong>, a property maintenance company in the UK — covering full Website
+            Design, Custom Domain, Technical SEO, Lead Generation &amp; Google Ads Management. Project value:
+            <strong>₹40,000</strong>. Successfully boosted their online presence from zero to live.
+        </p>
+        <div class="client-preview-strip">
+            <span class="cp-item"><i class="fas fa-globe"></i> Website</span>
+            <span class="cp-sep">+</span>
+            <span class="cp-item"><i class="fas fa-search"></i> SEO</span>
+            <span class="cp-sep">+</span>
+            <span class="cp-item"><i class="fas fa-bullhorn"></i> Ads</span>
+            <span class="cp-sep">+</span>
+            <span class="cp-item"><i class="fas fa-network-wired"></i> Domain</span>
+            <span class="cp-sep">+</span>
+            <span class="cp-item"><i class="fas fa-chart-line"></i> Leads</span>
+        </div>
+        <div class="ach-links-row">
+            <a href="https://propcarenw.co.uk/" target="_blank" class="ach-link-btn ach-link-live">
+                <i class="fas fa-external-link-alt"></i> Live Site
+            </a>
+            <a href="https://linkedin.com/in/heaven-flauner-b12ba6384" target="_blank" class="ach-link-btn ach-link-li">
+                <i class="fab fa-linkedin-in"></i> LinkedIn Post
+            </a>
+        </div>
+    </div>
+</div>
+
+<!-- Achievement 2: Global Hackathon Organizer -->
+<div class="achievement-card aos-init aos-animate" data-aos="fade-up" data-aos-delay="200" style="opacity: 1; transform: none;">
+    <div class="ach-glow-ring"></div>
+    <div class="ach-icon-wrapper">
+        <div class="ach-icon"><i class="fas fa-globe-asia"></i></div>
+        <div class="ach-badge">Organizer</div>
+    </div>
+    <div class="ach-body">
+        <div class="ach-tag-row">
+            <span class="ach-tag global">🌍 Global Level</span>
+            <span class="ach-tag org">Organization</span>
+        </div>
+        <h3 class="ach-title">Global Hackathon Organizer</h3>
+        <p class="ach-desc">Served as <strong>Manager</strong> at a prestigious global-level hackathon
+            organization. Successfully attracted, vetted and managed participants and teams from world-class
+            tech companies. Coordinated multi-track event operations across international timezones.</p>
+        <div class="company-logos-row">
+            <span class="co-chip"><i class="fab fa-google"></i> Google</span>
+            <span class="co-chip"><i class="fab fa-meta"></i> Meta</span>
+            <span class="co-chip"><i class="fab fa-amazon"></i> Amazon</span>
+            <span class="co-chip"><i class="fas fa-building"></i> +More</span>
+        </div>
+        <div class="ach-links-row">
+            <a href="https://futureai.mohamedmohasir.in/" target="_blank" class="ach-link-btn ach-link-live">
+                <i class="fas fa-external-link-alt"></i> Live Site
+            </a>
+        </div>
+    </div>
+</div>
+
+<!-- Achievement 3: NIT National Ideathon -->
+<div class="achievement-card aos-init aos-animate" data-aos="fade-up" data-aos-delay="300" style="opacity: 1; transform: none;">
+    <div class="ach-glow-ring ach-glow-gold"></div>
+    <div class="ach-icon-wrapper">
+        <div class="ach-icon ach-icon-gold"><i class="fas fa-trophy"></i></div>
+        <div class="ach-badge ach-badge-gold">🥇 1st Prize</div>
+    </div>
+    <div class="ach-body">
+        <div class="ach-tag-row">
+            <span class="ach-tag national">🇮🇳 National Level</span>
+            <span class="ach-tag nit">NIT College</span>
+        </div>
+        <h3 class="ach-title">National Ideathon — First Place 🏆</h3>
+        <p class="ach-desc">Won <strong>First Prize 🥇</strong> at a <strong>National Level One-Day
+                Ideathon</strong> conducted at NIT College in collaboration with TCS Foundation. Presented
+            an innovative <strong>Smart Agriculture</strong> solution that outperformed participants from
+            top engineering institutions across India.</p>
+        <div class="ach-cert-preview" onclick="openAchCert('image/certifications image/certfications 22.jpeg')">
+            <img src="assets/images/certfications_22.jpeg" alt="NIT Ideathon Certificate" class="ach-cert-img">
+            <span class="ach-cert-label"><i class="fas fa-certificate"></i> Click to view certificate</span>
+        </div>
+        <div class="ach-links-row">
+            <a href="https://www.linkedin.com/feed/update/urn:li:activity:7424759789999575040/" target="_blank" class="ach-link-btn ach-link-li">
+                <i class="fab fa-linkedin-in"></i> LinkedIn Post
+            </a>
+        </div>
+    </div>
+</div>
