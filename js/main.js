@@ -206,6 +206,7 @@
             { img: "assets/images/PowerBiCertificate.jpg", title: "Power BI Data Visualization & Business Intelligence", issuer: "Edunet Foundation - Nov 2026" },
             { img: "assets/images/Python certificate Ocean Academy.jpeg", title: "Diploma in Python Programming", issuer: "Ocean Academy - Sep–Nov 2024" },
             { img: "assets/images/AI_IBM_Certificate.png", title: "Artificial Intelligence Foundations – IBM", issuer: "IBM SkillsBuild" },
+            { img: "assets/images/Excel.jpeg", title: "MS Excel ", issuer: "Microsoft - Dec 2026" },
             { img: "assets/images/Oracle.jpeg", title: "Oracle Cloud Infrastructure 2025 AI Foundations Associate", issuer: "Oracle - Mar 2025" },
             { img: "assets/images/Full stack.jpeg", title: "Full Stack Web Development (Python/Django)", issuer: "Ocean Academy - Nov 2024–Apr 2025" },
             { img: "assets/images/Mobile application.webp", title: "Android App Development for Beginners", issuer: "Simplilearn - July 2026" },
